@@ -1,7 +1,7 @@
 Welcome to the Ad-Insertion-Sample project wiki!
 
 ### Release
-V1.0
+[v1.0](https://github.com/OpenVisualCloud/Ad-Insertion-Sample/releases/tag/v1.0) - April 2019
 
 ### How to Contribute
 We welcome community contributions to the Open Visual Cloud repository. If you have an idea how to improve the product, please share it with us doing the following steps:    

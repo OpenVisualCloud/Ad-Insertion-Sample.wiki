@@ -1,7 +1,7 @@
 Welcome to the Ad-Insertion-Sample project wiki!
 
 ### Release
-N/A
+V1.0
 
 ### How to Contribute
 We welcome community contributions to the Open Visual Cloud repository. If you have an idea how to improve the product, please share it with us doing the following steps:    
